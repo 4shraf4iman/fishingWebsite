@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JORAN RIMBA | Stealth Sport Fishing & Prawn Arena</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        stealth: {
+                            black: '#0a0a0a',
+                            dark: '#121212',
+                            volt: '#d4ff00', /* Neon Green */
+                            gray: '#262626'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        impact: ['Bebas Neue', 'cursive'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass {
+            background: rgba(38, 38, 38, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .neon-border:hover {
+            box-shadow: 0 0 20px rgba(212, 255, 0, 0.3);
+            border-color: #d4ff00;
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #d4ff00, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: flex;
+            animation: marquee 30s linear infinite;
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #d4ff00; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-stealth-black text-white font-sans selection:bg-stealth-volt selection:text-black">
+
+    <div class="bg-stealth-volt py-2 overflow-hidden border-b border-black/10">
+        <div class="animate-marquee whitespace-nowrap text-black font-bold uppercase text-xs tracking-tighter">
+            <span class="mx-8">🔥 RECENT CATCH: 12KG SIAKAP BY ZULFIKRI AT 02:45 AM</span>
+            <span class="mx-8">💎 JACKPOT UPDATE: RM 5,250 TOTAL POOL</span>
+            <span class="mx-8">🦐 PRAWN ARENA: FRESH STOCK RELEASED 15 MINS AGO</span>
+            <span class="mx-8">🏆 TOP ANGLER OF THE MONTH: ABANG MAT (18.5KG)</span>
+            <span class="mx-8">🔥 RECENT CATCH: 12KG SIAKAP BY ZULFIKRI AT 02:45 AM</span>
+            <span class="mx-8">💎 JACKPOT UPDATE: RM 5,250 TOTAL POOL</span>
+            <span class="mx-8">🦐 PRAWN ARENA: FRESH STOCK RELEASED 15 MINS AGO</span>
+            <span class="mx-8">🏆 TOP ANGLER OF THE MONTH: ABANG MAT (18.5KG)</span>
+        </div>
+    </div>
+
+    <nav x-data="{ scrolled: false }" @scroll.window="scrolled = (window.pageYOffset > 50)"
+         :class="scrolled ? 'bg-stealth-black/95 py-3 border-b border-white/10' : 'bg-transparent py-6'"
+         class="fixed w-full top-10 z-50 transition-all duration-500">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="text-3xl font-impact tracking-tighter italic">
+                JORAN<span class="text-stealth-volt">RIMBA</span>
+            </a>
+            
+            <div class="hidden md:flex space-x-10 text-[10px] font-bold uppercase tracking-[0.2em]">
+                <a href="#experience" class="hover:text-stealth-volt transition">The Experience</a>
+                <a href="#rates" class="hover:text-stealth-volt transition">Rates</a>
+                <a href="#membership" class="hover:text-stealth-volt transition">Membership</a>
+                <a href="#corporate" class="hover:text-stealth-volt transition">B2B/Events</a>
+            </div>
+
+            <button onclick="window.open('https://wa.me/60123456789')" class="bg-stealth-volt text-black px-6 py-2 rounded-full font-bold text-xs uppercase hover:scale-105 transition transform">
+                Book Slot
+            </button>
+        </div>
+    </nav>
+
+    <header class="relative min-h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1544552866-d3ed42536cfd?auto=format&fit=crop&w=1920&q=80" 
+                 class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-b from-stealth-black/40 via-stealth-black/80 to-stealth-black"></div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10 pt-20">
+            <div class="max-w-4xl">
+                <span class="inline-block px-3 py-1 bg-white/10 text-stealth-volt font-bold text-[10px] tracking-widest mb-6 rounded border border-stealth-volt/30">OPEN 24 HOURS • MALAYSIA'S PREMIER POND</span>
+                <h1 class="text-7xl md:text-9xl font-impact leading-[0.85] mb-6 italic uppercase">
+                    BATTLE <br> <span class="text-gradient">THE BEAST</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-400 mb-10 max-w-2xl leading-relaxed">
+                    Premium Saltwater Predator Fishing and Indoor Udang Galah Arena. Designed for serious anglers who demand the best stock.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#rates" class="bg-stealth-volt text-black px-10 py-4 font-impact text-2xl rounded-sm hover:translate-x-2 transition-transform italic">
+                        START FISHING
+                    </a>
+                    <a href="#membership" class="border border-white/20 px-10 py-4 font-impact text-2xl rounded-sm hover:bg-white/10 transition italic">
+                        JOIN THE ELITE
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="experience" class="py-24 bg-stealth-black">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="md:col-span-2 group relative overflow-hidden rounded-3xl bg-stealth-dark h-[450px]">
+                    <img src="https://images.unsplash.com/photo-1516062423079-7ca13cdc7f5a?auto=format&fit=crop&w=1200&q=80" 
+                         class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition duration-1000">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stealth-black p-12 flex flex-col justify-end">
+                        <div class="flex items-center gap-2 mb-4">
+                            <span class="h-px w-8 bg-stealth-volt"></span>
+                            <span class="text-stealth-volt font-bold text-xs tracking-widest uppercase">Saltwater Arena</span>
+                        </div>
+                        <h3 class="text-5xl font-impact italic mb-4">THE MONSTER POND</h3>
+                        <p class="text-gray-400 max-w-md mb-6">Home to Siakap, Jenahak, and the legendary King Grouper. Daily restocking ensures a high strike rate for every session.</p>
+                        <div class="flex gap-4">
+                            <span class="bg-white/5 px-3 py-1 rounded text-[10px] border border-white/10 uppercase font-bold">3 Acres</span>
+                            <span class="bg-white/5 px-3 py-1 rounded text-[10px] border border-white/10 uppercase font-bold">24hr Access</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-3xl bg-stealth-gray h-[450px]">
+                    <div class="absolute inset-0 bg-stealth-volt/5 group-hover:bg-stealth-volt/10 transition"></div>
+                    <div class="p-12 flex flex-col h-full">
+                        <div class="text-5xl mb-8">🦐</div>
+                        <h3 class="text-4xl font-impact italic mb-4">PRAWN <br> ARENA</h3>
+                        <p class="text-sm text-gray-400 mb-8">Fully air-conditioned indoor pond. Perfect for family outings and casual competitive sessions.</p>
+                        <ul class="text-xs space-y-3 font-bold text-white/70">
+                            <li>+ FREE ROD RENTAL</li>
+                            <li>+ XL UDANG GALAH ONLY</li>
+                            <li>+ ON-SITE GRILL SERVICE</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rates" class="py-24 bg-stealth-dark relative overflow-hidden">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-6xl font-impact italic mb-4">SESSION <span class="text-stealth-volt">RATES</span></h2>
+                <p class="text-gray-500 uppercase tracking-widest text-xs">Professional Grade Experience at Competitive Rates</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="glass p-10 rounded-3xl border-t-4 border-t-stealth-volt">
+                    <div class="flex justify-between items-start mb-10">
+                        <h4 class="font-impact text-3xl italic">SALTWATER</h4>
+                        <span class="text-[10px] bg-stealth-volt text-black px-2 py-1 font-bold rounded">BEST FOR PROS</span>
+                    </div>
+                    <div class="space-y-8">
+                        <div class="flex justify-between items-end border-b border-white/5 pb-4">
+                            <div>
+                                <p class="text-white font-bold">3 Hour Sprint</p>
+                                <p class="text-xs text-gray-500">Includes landing net use</p>
+                            </div>
+                            <span class="text-3xl font-impact text-stealth-volt italic">RM 60</span>
+                        </div>
+                        <div class="flex justify-between items-end border-b border-white/5 pb-4">
+                            <div>
+                                <p class="text-white font-bold">6 Hour Pro Pass</p>
+                                <p class="text-xs text-gray-500">Includes 1 pack live bait</p>
+                            </div>
+                            <span class="text-3xl font-impact text-stealth-volt italic">RM 100</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass p-10 rounded-3xl border-t-4 border-t-white">
+                    <div class="flex justify-between items-start mb-10">
+                        <h4 class="font-impact text-3xl italic">PRAWN ARENA</h4>
+                        <span class="text-[10px] bg-white text-black px-2 py-1 font-bold rounded">FAMILY FAVORITE</span>
+                    </div>
+                    <div class="space-y-8">
+                        <div class="flex justify-between items-end border-b border-white/5 pb-4">
+                            <div>
+                                <p class="text-white font-bold">2 Hour Session</p>
+                                <p class="text-xs text-gray-500">Min. entry level</p>
+                            </div>
+                            <span class="text-3xl font-impact text-white italic">RM 40</span>
+                        </div>
+                        <div class="flex justify-between items-end border-b border-white/5 pb-4">
+                            <div>
+                                <p class="text-white font-bold">3 Hour Relax</p>
+                                <p class="text-xs text-gray-500">Most popular choice</p>
+                            </div>
+                            <span class="text-3xl font-impact text-white italic">RM 55</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="membership" class="py-24 border-y border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-16 items-center">
+                <div class="md:w-1/2">
+                    <h2 class="text-6xl font-impact italic mb-6 uppercase tracking-tighter">THE <span class="text-stealth-volt">ELITE</span> CLUB</h2>
+                    <p class="text-gray-400 mb-8 text-lg leading-relaxed">
+                        Stop paying walk-in rates. Join Malaysia's most dedicated angling community. Our membership is designed for the 1% who fish every week.
+                    </p>
+                    <div class="space-y-4 mb-10 text-sm">
+                        <div class="flex items-center gap-4">
+                            <div class="w-2 h-2 bg-stealth-volt rounded-full"></div>
+                            <span>Flat 15% discount on all pond sessions</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-2 h-2 bg-stealth-volt rounded-full"></div>
+                            <span>VIP Priority Booking (Skip the peak hour queue)</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-2 h-2 bg-stealth-volt rounded-full"></div>
+                            <span>Access to Member-Only "Midnight Strike" Tournaments</span>
+                        </div>
+                    </div>
+                    <button class="w-full md:w-auto bg-transparent border-2 border-stealth-volt text-stealth-volt px-10 py-4 font-impact text-2xl italic hover:bg-stealth-volt hover:text-black transition uppercase">
+                        Apply for Membership
+                    </button>
+                </div>
+                <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                    <div class="bg-stealth-gray p-10 rounded-3xl text-center border border-white/5">
+                        <div class="text-5xl font-impact text-white mb-2">98%</div>
+                        <div class="text-[10px] uppercase tracking-[0.3em] text-gray-500 font-bold">Retention</div>
+                    </div>
+                    <div class="bg-stealth-gray p-10 rounded-3xl text-center border border-white/5">
+                        <div class="text-5xl font-impact text-white mb-2">5K+</div>
+                        <div class="text-[10px] uppercase tracking-[0.3em] text-gray-500 font-bold">Active Community</div>
+                    </div>
+                    <div class="bg-stealth-volt p-12 rounded-3xl text-center md:col-span-2">
+                        <p class="text-black font-impact text-2xl italic mb-2">"THE UNDISPUTED CHAMPION OF SELANGOR FISHING PONDS"</p>
+                        <p class="text-black/60 font-bold text-xs uppercase tracking-widest">- Angler Magazine 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="corporate" class="py-24 bg-white text-black">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div class="max-w-xl">
+                    <h2 class="text-6xl font-impact italic uppercase leading-none mb-4">Corporate <br> <span class="text-gray-400">Site Takeover</span></h2>
+                    <p class="text-gray-600">Swap the boring office retreat for a high-stakes fishing tournament. We provide the gear, the fish, and the buffet.</p>
+                </div>
+                <a href="#" class="text-black font-bold text-sm underline underline-offset-8 tracking-widest uppercase hover:text-stealth-volt transition">Download Corporate Deck</a>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-1">
+                <div class="bg-gray-50 p-12 border border-black/5 hover:bg-black hover:text-white transition-all group">
+                    <h3 class="text-3xl font-impact italic mb-4">TEAM TOURNAMENTS</h3>
+                    <p class="text-sm opacity-70 mb-8">Professional refereeing, live scoring, and trophies. Perfect for 20-100 pax.</p>
+                    <span class="text-xs font-bold uppercase tracking-widest border-b border-current">Inquire Now</span>
+                </div>
+                <div class="bg-gray-50 p-12 border border-black/5 hover:bg-black hover:text-white transition-all group">
+                    <h3 class="text-3xl font-impact italic mb-4">PRIVATE CATERING</h3>
+                    <p class="text-sm opacity-70 mb-8">On-site Halal buffet and private lounge access for your executive team.</p>
+                    <span class="text-xs font-bold uppercase tracking-widest border-b border-current">View Menu</span>
+                </div>
+                <div class="bg-gray-50 p-12 border border-black/5 hover:bg-black hover:text-white transition-all group">
+                    <h3 class="text-3xl font-impact italic mb-4">BRAND EVENTS</h3>
+                    <p class="text-sm opacity-70 mb-8">Exclusive 24-hour site rental for product launches and media filming.</p>
+                    <span class="text-xs font-bold uppercase tracking-widest border-b border-current">Contact Management</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 bg-stealth-black border-t border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-20">
+                <div class="col-span-2">
+                    <h2 class="text-4xl font-impact italic mb-6">JORAN<span class="text-stealth-volt">RIMBA</span></h2>
+                    <p class="text-gray-500 max-w-sm mb-8 italic">The ultimate destination for the modern angler. Established 2018. Open 24/7/365.</p>
+                    <div class="flex gap-6">
+                        <a href="#" class="text-gray-400 hover:text-stealth-volt transition uppercase font-bold text-[10px] tracking-widest">Instagram</a>
+                        <a href="#" class="text-gray-400 hover:text-stealth-volt transition uppercase font-bold text-[10px] tracking-widest">Facebook</a>
+                        <a href="#" class="text-gray-400 hover:text-stealth-volt transition uppercase font-bold text-[10px] tracking-widest">TikTok</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-xs uppercase tracking-widest mb-6 text-stealth-volt">Locate Us</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed italic">
+                        Lot 45, Jalan Kebun Teh,<br>
+                        Hulu Langat, Selangor,<br>
+                        Malaysia.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-xs uppercase tracking-widest mb-6 text-stealth-volt">Hotline</h4>
+                    <p class="text-white text-xl font-impact italic">+60 12-345 6789</p>
+                    <p class="text-gray-500 text-xs mt-2 uppercase">Management & Bookings</p>
+                </div>
+            </div>
+            <div class="text-[10px] text-gray-700 uppercase tracking-[0.8em] text-center border-t border-white/5 pt-10">
+                &copy; 2026 JORAN RIMBA STEALTH DIVISION. PROAngler Group.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
